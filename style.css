@@ -1,0 +1,73 @@
+.bordasuperiorfixa {
+    margin-top: -80px;
+    left: 0;
+    width: 100%;
+    height: 82px;
+    z-index: 1;
+    background-color: cadetblue;
+    position: relative;
+}
+hr {
+    border: none;
+    height: 2px;
+    background-color: black;
+    width: 100%;
+    margin-top: 80px;
+    position: relative;
+}
+h1 { 
+    font-size: 50px;
+    color: black;
+    margin-top: -70px;
+    z-index: 2;   
+    position: relative;
+}
+#menu {
+    margin-top: -50px;
+    left: 500px;
+    z-index: 3;
+    position: relative;
+}
+#menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right: 20px;
+}
+#SobreMim {
+    margin-top: 150px;
+    height: 100vh;
+    width: 100%;
+}
+h2 {
+    display: flex;
+    font-size: 50px;
+    color: black;
+    font-family: Product Sans Regular;
+    margin-top: 80px;
+    justify-content: center;
+}
+h3 {
+    display: flex;
+    font-size: 50px;
+    color: black;
+    font-family: Product Sans Regular;
+    margin-top: 20px;
+    justify-content: center;
+}
+h4 {
+    display: flex;
+    font-size: 50px;
+    color: black;
+    font-family: Product Sans Regular;
+    margin-top: 30px;
+    justify-content: center;
+}
+h5 {
+    display: flex;
+    font-size: 50px;
+    color: black;
+    font-family: Product Sans Regular;
+    margin-top: 30px;
+    justify-content: center;
+}
